@@ -175,3 +175,7 @@ The immediate implementation target is to scaffold Tauri and expose the first th
 - RAM/system health snapshot
 
 Once these are live, UI can be iterated rapidly against real runtime data.
+
+## License
+
+MIT licensed. See [LICENSE](LICENSE).
